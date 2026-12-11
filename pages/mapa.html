@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карта штатов Бразилии — TudoBrasil</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="../index.html">TudoBrasil</a>
+      <nav class="site-nav">
+        <div class="busca">
+          <input type="search" id="campo-busca"
+                 placeholder="Поиск: "
+                 autocomplete="off">
+          <div class="busca-resultados" id="busca-resultados"></div>
+        </div>        
+        <a href="../index.html">Главная</a>
+        <a href="brasil.html">О Бразилии</a>
+        <a href="cidades.html">Города</a>
+        <a href="quiz.html">Квиз</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Карта штатов Бразилии</h2>
+    <p>Наведите курсор — штат подсветится. Клик по штату откроет его страницу.</p>
+    <div class="filtros-regiao" id="filtros-regiao"></div>
+    <div id="map"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>TudoBrasil — учебный проект о Бразилии на русском языке.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="../js/brazil-states.js"></script>
+  <script src="../js/mapa.js"></script>
+  <script src="../data/estados.js"></script>
+  <script src="../data/cidades.js"></script>
+  <script src="../js/filtro.js"></script>
+  <script src="../js/busca.js"></script>
+  <script src="../js/ui.js"></script>
+</body>
+</html>

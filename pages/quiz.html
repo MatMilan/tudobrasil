@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Квиз: Насколько ты знаешь Бразилию — TudoBrasil</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="../index.html">TudoBrasil</a>
+      <nav class="site-nav">
+        <a href="../index.html">Главная</a>
+        <a href="mapa.html">Карта штатов</a>
+        <a href="cidades.html">Города</a>
+        <a href="brasil.html">О Бразилии</a>
+        <a href="historia.html">История</a>
+        <a href="quiz.html">Квиз</a>
+      </nav>
+      <div class="busca">
+        <input type="search" id="campo-busca"
+               placeholder="Поиск: штат, город, тема…"
+               autocomplete="off">
+        <div class="busca-resultados" id="busca-resultados"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Квиз: Насколько ты знаешь Бразилию?</h1>
+    <div id="quiz"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>TudoBrasil — учебный проект о Бразилии на русском языке.</p>
+    </div>
+  </footer>
+
+  <script src="../data/quiz.js"></script>
+  <script src="../js/quiz.js"></script>
+  <script src="../js/busca.js"></script>
+  <script src="../js/ui.js"></script>
+</body>
+</html>

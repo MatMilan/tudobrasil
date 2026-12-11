@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Города Бразилии — TudoBrasil</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="../index.html">TudoBrasil</a>
+      <nav class="site-nav">
+        <a href="../index.html">Главная</a>
+        <a href="brasil.html">О Бразилии</a>
+        <a href="mapa.html">Карта штатов</a>
+        <a href="cidades.html">Города</a>
+        <a href="historia.html">История</a>
+        <a href="quiz.html">Квиз</a>
+      </nav>
+      <div class="busca">
+        <input type="search" id="campo-busca"
+               placeholder="Поиск: штат, город, тема…"
+               autocomplete="off">
+        <div class="busca-resultados" id="busca-resultados"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Города-миллионники</h1>
+    <p>В Бразилии 17 городов с населением больше миллиона — по переписи
+       2022 года. Размер круга на карте пропорционален населению;
+       клик по кругу или по строке таблицы откроет страницу города.</p>
+
+    <div id="mapa-cidades" class="mapa-cidades"></div>
+
+    <h2>По числу жителей</h2>
+    <table id="tabela-cidades">
+      <tr><th>№</th><th>Город</th><th>Штат</th><th>Население</th></tr>
+    </table>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>TudoBrasil — учебный проект о Бразилии на русском языке.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="../data/estados.js"></script>
+  <script src="../data/cidades.js"></script>
+  <script src="../js/cidades.js"></script>
+  <script src="../js/busca.js"></script>
+  <script src="../js/ui.js"></script>
+</body>
+</html>
